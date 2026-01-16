@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiClient.Views.EditPage"
+             Title="Редактирование">
+    <ScrollView Padding="20">
+        <StackLayout Spacing="15">
+            <Label Text="Район" FontAttributes="Bold" />
+            <Picker x:Name="РайонPicker" />
+           
+            <Label Text="Культура" FontAttributes="Bold" />
+            <Picker x:Name="КультураПicker" />
+
+            <Label Text="Урожайность (ц/га)" FontAttributes="Bold" />
+            <Entry x:Name="УрожайностьEntry" Keyboard="Numeric" />
+
+            <Label Text="Год" FontAttributes="Bold" />
+            <Entry x:Name="ГодEntry" Keyboard="Numeric" />
+
+            <Button Text="Сохранить" Clicked="OnSaveClicked" Margin="0,20" />
+            <Button Text="Удалить" Clicked="OnDeleteClicked" x:Name="DeleteButton" IsVisible="False" TextColor="Red" />
+        </StackLayout>
+    </ScrollView>
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Назад" Clicked="OnBackClicked" />
+    </ContentPage.ToolbarItems>
+</ContentPage>
